@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+services.json
+logs/
+dist/
+build/
+*.spec
+.pytest_cache/
