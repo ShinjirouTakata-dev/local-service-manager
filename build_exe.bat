@@ -19,38 +19,38 @@ exit /b 0
 
 :failed
 echo.
-echo ãƒ“ãƒ«ãƒ‰ã«å¤±æ•—ã—ã¾ã—ãŸã€‚ä¸Šã®ã‚¨ãƒ©ãƒ¼ã‚’ç¢ºèªã—ã¦ãã ã•ã„ã€‚
+echo ƒrƒ‹ƒh‚ÉŽ¸”s‚µ‚Ü‚µ‚½Bã‚ÌƒGƒ‰[‚ðŠm”F‚µ‚Ä‚­‚¾‚³‚¢B
 pause
 exit /b 1
 
 :no_python
 echo ============================================================
-echo  Python ãŒè¦‹ã¤ã‹ã‚Šã¾ã›ã‚“ã§ã—ãŸã€‚
+echo  Python ‚ªŒ©‚Â‚©‚è‚Ü‚¹‚ñ‚Å‚µ‚½B
 echo ============================================================
-echo  ã“ã®ã‚½ãƒ•ãƒˆã® exe åŒ– / å®Ÿè¡Œã«ã¯ Python 3.10 ä»¥ä¸ŠãŒå¿…è¦ã§ã™ã€‚
+echo  ‚±‚Ìƒ\ƒtƒg‚Ì exe ‰» / ŽÀs‚É‚Í Python 3.10 ˆÈã‚ª•K—v‚Å‚·B
 echo.
 where winget >nul 2>&1
 if errorlevel 1 goto :manual
-echo  winget ã§ Python 3.12 ã‚’è‡ªå‹•ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã§ãã¾ã™ã€‚
-set /p ANSWER="ä»Šã™ãã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã—ã¾ã™ã‹ï¼Ÿ [Y/n] "
+echo  winget ‚Å Python 3.12 ‚ðŽ©“®ƒCƒ“ƒXƒg[ƒ‹‚Å‚«‚Ü‚·B
+set /p ANSWER="¡‚·‚®ƒCƒ“ƒXƒg[ƒ‹‚µ‚Ü‚·‚©H [Y/n] "
 if /i "%ANSWER%"=="n" goto :manual
 winget install -e --id Python.Python.3.12 --accept-source-agreements --accept-package-agreements
 echo.
-echo  ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ãŒçµ‚ã‚ã£ãŸã‚‰ã€ã“ã®çª“ã‚’é–‰ã˜ã¦
-echo  ã‚‚ã†ä¸€åº¦ã“ã® bat ã‚’å®Ÿè¡Œã—ã¦ãã ã•ã„ã€‚
-echo  ï¼ˆPATH ã‚’èª­ã¿ç›´ã™ãŸã‚ã€çª“ã®é–‹ãç›´ã—ãŒå¿…è¦ã§ã™ï¼‰
+echo  ƒCƒ“ƒXƒg[ƒ‹‚ªI‚í‚Á‚½‚çA‚±‚Ì‘‹‚ð•Â‚¶‚Ä
+echo  ‚à‚¤ˆê“x‚±‚Ì bat ‚ðŽÀs‚µ‚Ä‚­‚¾‚³‚¢B
+echo  iPATH ‚ð“Ç‚Ý’¼‚·‚½‚ßA‘‹‚ÌŠJ‚«’¼‚µ‚ª•K—v‚Å‚·j
 pause
 exit /b 1
 
 :manual
-echo  æ‰‹å‹•ã§å…¥ã‚Œã‚‹å ´åˆ:
-echo    1. https://www.python.org/downloads/ ã‚’é–‹ã
-echo    2. æœ€æ–°ã® Python 3.x ã‚’ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã—ã¦å®Ÿè¡Œ
-echo    3. æœ€åˆã®ç”»é¢ã§ã€ŒAdd python.exe to PATHã€ã«å¿…ãšãƒã‚§ãƒƒã‚¯
-echo    4. ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«å¾Œã€ã“ã® bat ã‚’ã‚‚ã†ä¸€åº¦å®Ÿè¡Œ
+echo  Žè“®‚Å“ü‚ê‚éê‡:
+echo    1. https://www.python.org/downloads/ ‚ðŠJ‚­
+echo    2. ÅV‚Ì Python 3.x ‚ðƒ_ƒEƒ“ƒ[ƒh‚µ‚ÄŽÀs
+echo    3. Å‰‚Ì‰æ–Ê‚ÅuAdd python.exe to PATHv‚É•K‚¸ƒ`ƒFƒbƒN
+echo    4. ƒCƒ“ƒXƒg[ƒ‹ŒãA‚±‚Ì bat ‚ð‚à‚¤ˆê“xŽÀs
 echo.
-echo  â€» Microsoft Store ã® python ãŒé–‹ã„ã¦ã—ã¾ã†å ´åˆã¯ã€
-echo     è¨­å®š ^> ã‚¢ãƒ—ãƒª ^> ã‚¢ãƒ—ãƒªå®Ÿè¡Œã‚¨ã‚¤ãƒªã‚¢ã‚¹ ã§
-echo     python.exe / python3.exe ã‚’ OFF ã«ã—ã¦ãã ã•ã„ã€‚
+echo  ¦ Microsoft Store ‚Ì python ‚ªŠJ‚¢‚Ä‚µ‚Ü‚¤ê‡‚ÍA
+echo     Ý’è ^> ƒAƒvƒŠ ^> ƒAƒvƒŠŽÀsƒGƒCƒŠƒAƒX ‚Å
+echo     python.exe / python3.exe ‚ð OFF ‚É‚µ‚Ä‚­‚¾‚³‚¢B
 pause
 exit /b 1
