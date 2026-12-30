@@ -87,6 +87,22 @@ pythonw service_manager.py
 }
 ```
 
+## 「Pythonが無い」と言われる場合
+
+`build_exe.bat` / `run.bat` は Python 3.10 以上が必要です。見つからない場合は
+bat が案内を出し、winget が使える環境ではその場で Python 3.12 を
+インストールできます（インストール後は窓を閉じて bat を再実行）。
+
+手動で入れる場合:
+
+1. https://www.python.org/downloads/ から最新の Python 3.x を入れる
+2. インストーラ最初の画面で **「Add python.exe to PATH」に必ずチェック**
+3. bat をもう一度実行
+
+Microsoft Store の画面が開いてしまう場合は、Windows の
+設定 → アプリ → アプリ実行エイリアス で `python.exe` / `python3.exe` を
+OFF にしてください。
+
 ## 開発
 
 ```bash
